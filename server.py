@@ -5,6 +5,7 @@ import socket
 #Cria um socket do tipo rede e TCP
 socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
+
 socket.bind(("localhost", 9473))
 socket.listen()
 
